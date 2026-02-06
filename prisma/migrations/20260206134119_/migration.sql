@@ -1,0 +1,9 @@
+-- CreateTable
+CREATE TABLE "Todo" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "todods" TEXT NOT NULL,
+    "status" BOOLEAN NOT NULL,
+    "pris" INTEGER NOT NULL,
+    "creted_at" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" DATETIME NOT NULL
+);
